@@ -1,0 +1,24 @@
+Some Jargons and Prerequisites Required before we begin:
+Virtual Machines : An isolated environment on top of your exisiting system. A VM has it's on Operating System.
+Hypervisor : Used for connecting and managing Virtual Machines (VMs). There are two types of Hypervisors .
+
+1) Type 1 Bare Metal : Used in servers for creating several VMs. Example : VMWare, Microsoft Hypervisor
+2) Type 2 Hosted : Used on personal machines to divide it into multiple VMs. Example : Virtaul Box, VMWare WorkStation , Parallels Desktop .
+
+
+Containers --> Containers are a bundle/package consiting of Application Libraries , system dependencies. They do not have a Operating System of their own. Hence they are lighter in comparision to VMs.
+Then how do they perform tasks that requires OS. They make use of Base OS (kernel specifically) on top of which they are running (a VM or your laptop).
+Hence an important interview question is how are containers lighter than VMs?
+The reason is that they do not have a complete OS. Instead they have certain applications libraries along with system dependencies and they make use of the Base OS(kernel).
+
+So hypervisors are for utilizing the machines efficiently. For example : A data center with several machines each of 100GB RAM and 100 Cores, can now be used by several people at the same time according to their requirement.
+Now think instead of several machines of lower power can now be replaced by a single powerful machine reducing space occupancy.
+Also now the machines are getting efficiently utilized.
+
+Now what was the need of the containers then?
+Say a VM of 25GB and 25 cores was allocated to you but your application requires at max 18GB and 15 cores. The resources are getting wasted here right? For this containers came into play.
+Instead of running several VMs we now run only few large VMs. These containers make use of the resources of these VM and do not hold onto the resources when not in use.
+Hence reducing infra cost.
+
+
+
